@@ -6,9 +6,7 @@ A real-time computer vision project that detects objects through a laptop webcam
 
 <img width="1470" height="956" alt="Screenshot 2026-12-18 at 5 37 14 PM" src="https://github.com/user-attachments/assets/2ff5ea97-318b-4287-bcc4-c9ebe6c69855" />
 
-
-![Uploading Screenshot 2026-12-18 at 5.36.59 PM.png…]()
-
+<img width="1470" height="956" alt="Screenshot 2026-12-18 at 5 36 59 PM" src="https://github.com/user-attachments/assets/b54f0b9b-e11b-4085-bf2c-44b35596597f" />
 
 
 ## Features
