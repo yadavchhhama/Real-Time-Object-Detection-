@@ -1,6 +1,16 @@
 # Real-Time-Object-Detection-
 A real-time computer vision project that detects objects through a laptop webcam using YOLO and  recognizes  hand gestures using MediaPipe, all in a single live video stream built with Python and OpenCV.
 
+
+<img width="1470" height="956" alt="Screenshot 2026-12-18 at 5 36 18 PM" src="https://github.com/user-attachments/assets/bcbf7e99-cecc-4623-8cda-25aeba6fd21e" />
+
+<img width="1470" height="956" alt="Screenshot 2026-12-18 at 5 37 14 PM" src="https://github.com/user-attachments/assets/2ff5ea97-318b-4287-bcc4-c9ebe6c69855" />
+
+
+![Uploading Screenshot 2026-12-18 at 5.36.59 PM.png…]()
+
+
+
 ## Features
 
 - Real-time object detection (person, chair, dog, bottle and 80 COCO classes)
